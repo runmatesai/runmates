@@ -1,0 +1,30 @@
+{
+  "name": "@runmates/shared",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.1",
+  "exports": {
+    "./marketplace": {
+      "types": "./marketplace/index.d.ts"
+    },
+    "./users": {
+      "types": "./users/index.d.ts"
+    },
+    "./common": {
+      "types": "./common/index.d.ts"
+    },
+    "./leads": {
+      "types": "./leads/index.d.ts"
+    },
+    "./training-plans": {
+      "types": "./training-plans/index.d.ts"
+    }
+  }
+}
